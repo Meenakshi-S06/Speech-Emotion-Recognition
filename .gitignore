@@ -1,0 +1,8 @@
+logs/
+dataset/
+tf_env/
+__pycache__/
+models/*.keras
+models/*.h5
+*.pkl
+features.csv
